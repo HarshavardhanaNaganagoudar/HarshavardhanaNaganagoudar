@@ -6,15 +6,13 @@ Independent AI Safety Researcher with 6+ years in software testing and automatio
 
 **Languages:** Python, SQL
 
-**AI / ML:** PyTorch, TensorFlow, Deep Learning, NLP, LLMs, Reinforcement Learning
+**AI / ML:** PyTorch, Deep Learning, NLP, LLMs, Reinforcement Learning
 
-**AI Safety Research:** AI Safety, AI Alignment, Interpretability, LLM Behavioral Evaluations
+**AI Safety Research:** AI Safety, AI Alignment, Mechanistic Interpretability, LLM Behavioral Evaluations, Model Behavior Analysis
 
 **LLMs & Agents:** LangChain, LangGraph, Deep Agents, Model Context Protocol (MCP)
 
-**Libraries & Tools:** Transformers, TRL, Unsloth, Hugging Face, Scikit-learn, NumPy, Pandas, Jupyter, Ollama
-
-**Cloud & Dev:** Git, AWS
+**Libraries & Tools:** Transformers, TRL, Unsloth, NumPy, Pandas, Scikit-learn, Git, Jupyter, AWS, Hugging Face, Ollama
 
 ## 🌱 Current Focus
 
