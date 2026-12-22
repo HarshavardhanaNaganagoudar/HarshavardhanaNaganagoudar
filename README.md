@@ -16,12 +16,11 @@ Independent AI Safety Researcher with 6+ years in software testing and automatio
 
 ## 🌱 Current Focus
 
-- Training and fine-tuning LLMs
-- Agentic AI and multi-agent systems
-- Reinforcement Learning
-- AI safety (AI Alignment, Interpretability, AI control)
-- Model Context Protocol (MCP)
-- Open-source AI
+- AI safety research: alignment, AI control and interpretability
+- Safety evaluations such as sandbagging, monitoring evasion, goal-guarding and deployment awareness
+- Oversight of agentic and multi-agent systems
+- Training and fine-tuning LLMs, including reinforcement learning
+- Open-source tooling, including Model Context Protocol (MCP)
 
 ## 🌟 Beyond Tech
 
