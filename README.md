@@ -1,6 +1,6 @@
 # Hi there, I'm Harsha 👋
 
-Software Engineer with 6+ years of experience in software testing and automation, transitioning into AI/ML through hands-on development of LLMs, deep learning models, reinforcement learning, AI agents, and AI alignment & interpretability experiments. Skilled in Python, PyTorch, TensorFlow, NLP, and modern LLM frameworks for building and evaluating intelligent AI systems.
+Independent AI Safety Researcher with 6+ years in software testing and automation. I design controlled experiments on how LLMs and AI agents behave under oversight, including sandbagging, monitoring evasion, goal-guarding and deployment awareness. Skilled in Python, PyTorch and local LLM evaluation.
 
 ## ⚡ Tech Stack
 
